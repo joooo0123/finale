@@ -1,0 +1,9 @@
+Django==4.2.7
+djangorestframework==3.14.0
+django-cors-headers==4.3.1
+# Pillow is optional for image handling. On Windows + Python 3.14 building Pillow may fail.
+# If you need image support, install Pillow manually after installing build tools or use Python 3.11/3.12.
+# Pillow==10.1.0
+python-decouple==3.8
+django-filter==23.3
+requests==2.31.0
